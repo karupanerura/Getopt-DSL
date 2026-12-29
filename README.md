@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Getopt-DSL/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Getopt-DSL/actions)
 # NAME
 
 Getopt::DSL - It's new $module
